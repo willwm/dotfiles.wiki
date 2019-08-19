@@ -4,7 +4,7 @@
 Get-WindowsOptionalFeature -Online | Where-Object State -eq "Enabled" | Sort-Object -Property "FeatureName" | Foreach { $_.FeatureName }
 ```
 
-FindTextInFiles.ps1
+[Find-TextInFiles.ps1](https://gist.github.com/willwm/4eee9f93e223229a60268808b4da4acc)
 ```powershell
 # https://win32.io/posts/How-To-Find-Text-PowerShell
 Get-ChildItem "C:\path\to\folder"  -recurse | Where-Object { (Get-Content $_) -like '*TextToFind*' } | Select-Object { $_.FullName } 
